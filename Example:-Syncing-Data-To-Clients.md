@@ -15,7 +15,7 @@ lovernet:addProcessOnServer('t',function(self,peer,arg,storage)
   return socket.gettime()
 end)
 
--- Get board updates
+-- Get unit updates
 lovernet:addOp('u')
 lovernet:addValidateOnServer('u',"number")
 lovernet:addProcessOnServer('u',function(self,peer,arg,storage)
@@ -105,7 +105,7 @@ end
 
 function love.update(dt)
 
-  -- Request updates to the board with the latest board index
+  -- Request updates to the units with the latest unit index
   lovernet:sendData('u',unit_index)
 
   if lovernet:getCache('u') then
