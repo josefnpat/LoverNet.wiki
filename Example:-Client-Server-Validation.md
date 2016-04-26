@@ -12,7 +12,12 @@ For example, if you have:
   children = 3,
   programmer = true,
   phone_number = "123 456 7890",
-  friends = {"Richard Stallman","Ken Thompson","Dennis Ritchie","Douglas McIlroy"},
+  friends = {
+    "Richard Stallman",
+    "Ken Thompson",
+    "Dennis Ritchie",
+    "Douglas McIlroy",
+  },
 }
 ```
 
