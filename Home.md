@@ -21,6 +21,7 @@ Misc:
 
 * [[ASCII Diagram of the LoverNet module]]
 * [[Logging]]
+* [[Using Other SerDes' (Serializer/Deserializer)]]
 
 Notable Examples of Usage:
 
