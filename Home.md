@@ -11,8 +11,8 @@ Examples:
 * [[Example: Queuing Data To Client]]
 * [[Example: Queuing Data To Server]]
 * [[Example: Syncing Data To Clients]]
-* [[Example: Updating A Server Frequently]]
 * [[Example: Updating A Server Infrequently]]
+* [[Example: Updating A Server Frequently]]
 * [[Example: Client/Server Validation]]
 * [[Example: Client/Server Processing]]
 
