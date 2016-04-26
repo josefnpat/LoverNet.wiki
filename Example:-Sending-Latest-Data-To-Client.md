@@ -1,6 +1,6 @@
 To get the latest data for a client, we send an empty request every update and simply poll the data that we want.
 
-_In this example, we will see what users are connected to the server._
+_In this example, we will see how many users are connected to the server._
 
 For the server:
 
