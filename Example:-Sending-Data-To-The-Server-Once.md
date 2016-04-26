@@ -26,7 +26,7 @@ lovernetlib = require('lovernet')
 lovernet = lovernetlib.new()
 lovernet:addOp('whoami')
 
-lovernet:pushData('whomai','Dennis Ritchie')
+lovernet:pushData('whomai',{name='Dennis Ritchie'})
 
 function love.update(dt)
   lovernet:update(dt)
