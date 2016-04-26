@@ -56,8 +56,7 @@ end
 
 function love.update(dt)
 
-  lovernet:clearData('g')
-  lovernet:pushData('g',chat_index or 0)
+  lovernet:sendData('g',chat_index or 0)
 
   if lovernet:getCache('g') then
     for _,message in pairs(lovernet:getCache('g') do
