@@ -2,13 +2,13 @@ Welcome to the LoverNet wiki!
 
 Examples:
 
-* [[Example: Client Side Processing]]
-* [[Example: Queuing Data To Client]]
-* [[Example: Queuing Data To Server]]
 * [[Example: Sending Data To The Client Once]]
 * [[Example: Sending Data To The Server Once]]
 * [[Example: Sending Latest Data To Client]]
 * [[Example: Sending Latest Data To Server]]
+* [[Example: Queuing Data To Client]]
+* [[Example: Queuing Data To Server]]
+* [[Example: Client Side Processing]]
 * [[Example: Server Side Processing]]
 * [[Example: Syncing Data To Clients]]
 * [[Example: Updating A Server Frequently]]
