@@ -3,9 +3,9 @@ Welcome to the LoverNet wiki!
 Here is a visual representation of how the LoverNet module works:
 
 ```
-                             +------+
-                             |Server|
-                             +------+
+                            +-------+
+                            |Server |
+                            +-------+
                                 ^
                                 +
                             API Calls
