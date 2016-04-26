@@ -15,7 +15,6 @@ Examples:
 * [[Example: Updating A Server Frequently]]
 * [[Example: Syncing Data To Clients]]
 * [[Example: Client/Server Validation]]
-* [[Example: Client/Server Processing]]
 * [[Example: Client Processing Default]]
 
 Misc:
