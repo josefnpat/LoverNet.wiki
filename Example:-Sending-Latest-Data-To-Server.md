@@ -1,4 +1,4 @@
-To send the server the latest data that is available from a user, we clear the data stack before pushing data so that only the latest entry is sent when lovernet updates.
+To send the server the latest data that is available from a user, we send the data (thus clearing the stack) so that only the latest entry is sent when lovernet updates.
 
 _In this example, we will inform the server of the current mouse position._
 
@@ -27,8 +27,7 @@ lovernet = lovernetlib.new()
 lovernet:addOp('p')
 
 function love.update(dt)
-  lovernet:clearData('p')
-  lovernet:pushData('p',{
+  lovernet:sendData('p',{
     x=love.mouse.getX(),
     y=love.mouse.getY(),
   })
