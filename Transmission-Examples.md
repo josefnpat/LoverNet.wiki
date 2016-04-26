@@ -70,11 +70,6 @@ function love.update(dt)
 end
 ```
 
-
-## Waiting For Data To Be Retrieved
-
-Waiting on server version information
-
 ## Queuing Data To Server
 
 Sending all mouseclicks to server.
