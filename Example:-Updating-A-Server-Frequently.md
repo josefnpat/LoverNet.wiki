@@ -35,8 +35,7 @@ lovernet = lovernetlib.new{transmitRate=1/60}
 lovernet:addOp('p')
 
 function love.update(dt)
-  lovernet:clearData('p')
-  lovernet:pushData('p',{
+  lovernet:sendData('p',{
     x=love.mouse.getX(),
     y=love.mouse.getY(),
   })
