@@ -76,7 +76,7 @@ end
 
 ## Queuing Data To Server
 
-LoverNet decides when data should be sent and received over the network, but as a user this is transparent. To queue data, you will use the `:pushData` method and treat it as a stack.
+LoverNet decides when data should be sent and received over the network, but as a user this is transparent. To queue data, you will treat the sent data as a stack.
 
 _In this example, we will inform the server of every mouse press._
 
