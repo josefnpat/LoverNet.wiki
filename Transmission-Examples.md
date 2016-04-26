@@ -15,6 +15,10 @@ lovernet:addOp('version')
 lovernet:addProcessOnServer('version',function(self,peer,arg,storage)
   return '1.0'
 end)
+
+function love.update(dt)
+  lovernet:update(dt)
+end
 ```
 
 For the client:
