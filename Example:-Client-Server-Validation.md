@@ -75,8 +75,7 @@ lovernet:addOp('p')
 lovernet:addValidateOnClient('p',"string")
 
 function love.update(dt)
-  lovernet:clearData('p')
-  lovernet:pushData('p',{
+  lovernet:sendData('p',{
     x=love.mouse.getX(),
     y=love.mouse.getY(),
   })
