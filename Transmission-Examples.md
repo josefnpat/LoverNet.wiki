@@ -9,7 +9,7 @@ _In this example, we will ask the server what version it is running._
 For the server:
 
 ```lua
-lovernetlib = require("lovernet")
+lovernetlib = require('lovernet')
 lovernet = lovernetlib.new{type=lovernetlib.mode.server}
 lovernet:addOp('version')
 l:addProcessOnServer('version',function(self,peer,arg,storage)
@@ -20,7 +20,7 @@ end)
 For the client:
 
 ```lua
-lovernetlib = require("lovernet")
+lovernetlib = require('lovernet')
 lovernet = lovernetlib.new()
 lovernet:addOp('version')
 
@@ -42,9 +42,9 @@ _In this example, we will inform the server what our name is._
 For the server:
 
 ```lua
-lovernetlib = require("lovernet")
+lovernetlib = require('lovernet')
 lovernet = lovernetlib.new{type=lovernetlib.mode.server}
-lovernet:addOp("whoami")
+lovernet:addOp('whoami')
 l:addValidateOnServer('whoami',{name="string"})
 l:addProcessOnServer('whoami',function(self,peer,arg,storage)
   local user = self:getUser(peer)
@@ -59,11 +59,11 @@ end
 For the client:
 
 ```lua
-lovernetlib = require("lovernet")
+lovernetlib = require('lovernet')
 lovernet = lovernetlib.new()
-lovernet:addOp("whoami")
+lovernet:addOp('whoami')
 
-lovernet:pushData("whomai","Dennis Ritchie")
+lovernet:pushData('whomai','Dennis Ritchie')
 
 function love.update(dt)
   lovernet:update(dt)
@@ -72,7 +72,47 @@ end
 
 ## Queuing Data To Server
 
-Sending all mouseclicks to server.
+LoverNet decides when data should be sent and received over the network, but as a user this is transparent. To queue data, you will use the `:pushData` method and treat it as a stack.
+
+_In this example, we will inform the server of every mousepress._
+
+For the server:
+
+```lua
+lovernetlib = require("lovernet")
+lovernet = lovernetlib.new{type=lovernetlib.mode.server}
+lovernet:addOp('c') -- (c)lick .. use single character to reduce bandwidth
+l:addValidateOnServer('c',{x="number",y="number",b="number"})
+l:addProcessOnServer('c',function(self,peer,arg,storage)
+  local user = self:getUser(peer)
+  user.clicks = user.clicks or {}
+  table.insert(user.clicks,{
+    x=arg.x,
+    y=arg.y,
+    button=arg.b,
+  })
+end)
+
+function love.update(dt)
+  lovernet:update(dt)
+end
+```
+
+For the client:
+
+```lua
+lovernetlib = require("lovernet")
+lovernet = lovernetlib.new()
+lovernet:addOp('c')
+
+function love.mousepressed(x,y,button)
+  lovernet:pushData('c',{x=x,y=y,b=button})
+end
+
+function love.update(dt)
+  lovernet:update(dt)
+end
+```
 
 ## Queuing Data To Clients
 
