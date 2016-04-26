@@ -1,0 +1,71 @@
+_Todo: test code samples._
+
+## Sending Data To The Client Once
+
+In this example, we will ask the server what version it is running.
+
+## Sending Data To The Server Once
+
+To send data to the client once, the client must request the data from the server.
+
+In this example, we will inform the server what our name is.
+
+For the server:
+
+```lua
+lovernetlib = require("lovernet")
+lovernet = lovernetlib.new()
+lovernet:addOp("whoami")
+l:addValidateOnServer('whoami',{name="string"})
+l:addProcessOnServer('whoami',function(self,peer,arg,storage)
+  local user = self:getUser(peer)
+  user.name = arg.name
+end)
+
+function love.update(dt)
+  lovernet:update(dt)
+end
+```
+
+For the client:
+
+```lua
+lovernetlib = require("lovernet")
+lovernet = lovernetlib.new{type=lovernetlib.mode.server}
+lovernet:addOp("whoami")
+
+lovernet:pushData("whomai","Dennis Ritchie")
+
+function love.update(dt)
+  lovernet:update(dt)
+end
+```
+
+
+## Waiting For Data To Be Retrieved
+
+Waiting on server version information
+
+## Queuing Data To Server
+
+Sending all mouseclicks to server.
+
+## Queuing Data To Clients
+
+Updating a table of data for all clients.
+
+## Updating A Server Infrequently
+
+Checking for new chat messages
+
+## Updating A Server Frequently
+
+Checking the movement and rotation of a player
+
+## Server Side Processing
+
+Adding confetti
+
+## Client Side Processing
+
+Adding confetti
