@@ -25,6 +25,7 @@ lovernet = lovernetlib.new()
 lovernet:addOp('q')
 
 function love.update(dt)
+  lovernet:pushData('q')
   lovernet:update(dt)
 end
 
