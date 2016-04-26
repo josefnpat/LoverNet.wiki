@@ -1,45 +1,19 @@
 Welcome to the LoverNet wiki!
 
-Here is a visual representation of how the LoverNet module works:
+Examples:
 
-```
-                      +--------------------+
-                      |                    |
-                      |     +-------+      |
-                      |     |Server |      |
-                      |     +-------+      |
-                      |         ^          |
-                      |         +          |
-                      |     API Calls      |
-                      |         +          |
-                      |         ^          |
-                      | +-------+--------+ |
-                      | |LoverNet Server | |
-                      | +------+-+-------+ |
-                      |        v |         |
-                      |        | |         |
-                      +--------------------+
-                               | |
-                               + v
-                       Magic (enet & bitser)
-                               ^ +
-                               | |
-         +---------------------------------------------+
-         | +-------------------+ +-------------------+ |
-         | |                   | |                   | |
-+-------------------+ +-------------------+ +-------------------+
-|        | ^        | |        | ^        | |        | ^        |
-| +------+-+------+ | | +------+-+------+ | | +------+-+------+ |
-| |LoverNet Client| | | |LoverNet Client| | | |LoverNet Client| |
-| +-------+-------+ | | +-------+-------+ | | +-------+-------+ |
-|         ^         | |         ^         | |         ^         |
-|         +         | |         +         | |         +         |
-|     API Calls     | |     API Calls     | |     API Calls     |
-|         +         | |         +         | |         +         |
-|         ^         | |         ^         | |         ^         |
-|     +---+---+     | |     +---+---+     | |     +---+---+     |
-|     |Client |     | |     |Client |     | |     |Client |     |
-|     +-------+     | |     +-------+     | |     +-------+     |
-|                   | |                   | |                   |
-+-------------------+ +-------------------+ +-------------------+
-```
+* [[Example: Client Side Processing]]
+* [[Example: Queuing Data To Client]]
+* [[Example: Queuing Data To Server]]
+* [[Example: Sending Data To The Client Once]]
+* [[Example: Sending Data To The Server Once]]
+* [[Example: Sending Latest Data To Client]]
+* [[Example: Sending Latest Data To Server]]
+* [[Example: Server Side Processing]]
+* [[Example: Syncing Data To Clients]]
+* [[Example: Updating A Server Frequently]]
+* [[Example: Updating A Server Infrequently]]
+
+Misc:
+
+* [[ASCII Diagram of the LoverNet module]]
