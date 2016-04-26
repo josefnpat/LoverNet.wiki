@@ -13,10 +13,8 @@ Examples:
 * [[Example: Syncing Data To Clients]]
 * [[Example: Updating A Server Frequently]]
 * [[Example: Updating A Server Infrequently]]
-* [[Example: Client Side Validation]]
-* [[Example: Server Side Validation]]
-* [[Example: Client Side Processing]]
-* [[Example: Server Side Processing]]
+* [[Example: Client/Server Validation]]
+* [[Example: Client/Server Processing]]
 
 Misc:
 
