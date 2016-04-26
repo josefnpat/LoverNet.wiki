@@ -10,13 +10,13 @@ Examples:
 * [[Example: Sending Latest Data To Server]]
 * [[Example: Queuing Data To Client]]
 * [[Example: Queuing Data To Server]]
+* [[Example: Syncing Data To Clients]]
+* [[Example: Updating A Server Frequently]]
+* [[Example: Updating A Server Infrequently]]
 * [[Example: Client Side Validation]]
 * [[Example: Server Side Validation]]
 * [[Example: Client Side Processing]]
 * [[Example: Server Side Processing]]
-* [[Example: Syncing Data To Clients]]
-* [[Example: Updating A Server Frequently]]
-* [[Example: Updating A Server Infrequently]]
 
 Misc:
 
