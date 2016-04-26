@@ -2,8 +2,37 @@ _Todo: test code samples._
 
 ## Sending Data To The Client Once
 
-In this example, we will ask the server what version it is running.
+To send data to the client once, we request the server to do this. We send an empty request, and the server will respond appropriately.
 
+_In this example, we will ask the server what version it is running._
+
+For the server:
+
+```lua
+lovernetlib = require("lovernet")
+lovernet = lovernetlib.new{type=lovernetlib.mode.server}
+lovernet:addOp('version')
+l:addProcessOnServer('version',function(self,peer,arg,storage)
+  return "1.0"
+end)
+```
+
+For the client:
+
+```lua
+lovernetlib = require("lovernet")
+lovernet = lovernetlib.new()
+lovernet:addOp('version')
+
+lovernet:pushData('version')
+
+function love.update(dt)
+  if lovernet:getCache('version') then
+    assert( lovernet:getCache('version') == '1.0', 'Version Mismatch!' )
+  end
+  lovernet:update(dt)
+end
+```
 ## Sending Data To The Server Once
 
 To send data to the server once, we simply and blindly send information to the server to process.
@@ -14,7 +43,7 @@ For the server:
 
 ```lua
 lovernetlib = require("lovernet")
-lovernet = lovernetlib.new()
+lovernet = lovernetlib.new{type=lovernetlib.mode.server}
 lovernet:addOp("whoami")
 l:addValidateOnServer('whoami',{name="string"})
 l:addProcessOnServer('whoami',function(self,peer,arg,storage)
@@ -31,7 +60,7 @@ For the client:
 
 ```lua
 lovernetlib = require("lovernet")
-lovernet = lovernetlib.new{type=lovernetlib.mode.server}
+lovernet = lovernetlib.new()
 lovernet:addOp("whoami")
 
 lovernet:pushData("whomai","Dennis Ritchie")
