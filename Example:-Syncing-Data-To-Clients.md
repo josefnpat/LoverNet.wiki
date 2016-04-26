@@ -106,8 +106,7 @@ end
 function love.update(dt)
 
   -- Request updates to the board with the latest board index
-  lovernet:clearData('u')
-  lovernet:pushData('u',unit_index)
+  lovernet:sendData('u',unit_index)
 
   if lovernet:getCache('u') then
     for _,unit in pairs(lovernet:getCache('u')) do
@@ -117,8 +116,8 @@ function love.update(dt)
     lovernet:clearCache('u')
   end
 
-  lovernet:clearData('t')
-  lovernet:pushData('t')
+  -- Todo: sync every five seconds + figure out skew from ping
+  lovernet:sendData('t')
 
   time = lovernet:getCache('t') or time
 
