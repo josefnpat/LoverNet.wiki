@@ -5,8 +5,9 @@ _In this example, we will synchronize entities with start x/y/time and target x/
 For the server:
 
 ```lua
+socket = require "socket"
 lovernetlib = require "lovernet"
-  lovernet = lovernetlib.new{type=lovernetlib.mode.server}
+lovernet = lovernetlib.new{type=lovernetlib.mode.server}
 
 -- Add time sync
 lovernet:addOp('t')
@@ -47,6 +48,31 @@ for i = 1,100 do
 end
 
 function love.update(dt)
+
+  local storage = lovernet:getStorage()
+
+  if storage.units then
+    for _,unit in pairs(storage.units)
+
+      local time = socket.gettime()
+
+      local difft = time - unit.t
+      local distance = math.sqrt(
+        (unit.tx-unit.x)^2 +
+        (unit.ty-unit.y)^2 )
+      local amp = math.min(1,difft * unit.s / distance)
+
+      if amp == 1 then
+        storage.unit_index = storage.unit_index + 1
+        unit.t = time
+        unit.tx = arg.x
+        unit.ty = arg.y
+        unit.i = storage.unit_index
+      end
+
+    end
+  end
+
   lovernet:update(dt)
 end
 ```
