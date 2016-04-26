@@ -122,7 +122,7 @@ end
 
 To send the server the latest data that is available from a user, we clear the data stack before pushing data so that only the latest entry is sent when lovernet updates.
 
-_In this example, we will inform the server of every mouse press._
+_In this example, we will inform the server of the current mouse position._
 
 For the server:
 
