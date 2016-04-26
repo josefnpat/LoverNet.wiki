@@ -1,4 +1,4 @@
-To send data to the server once, we simply and blindly send information to the server to process.
+To send data to the server once, we send information to the server to process.
 
 _In this example, we will inform the server what our name is._
 
