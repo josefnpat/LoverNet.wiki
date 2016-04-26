@@ -201,14 +201,6 @@ function love.draw()
 end
 ```
 
-## Queuing Data To Client
-
-To queue data from the server, we make use of an index.
-
-_
-
-Chat example
-
 ## Sending Latest Data To Server
 
 To send the server the latest data that is available from a user, we clear the data stack before pushing data so that only the latest entry is sent when lovernet updates.
