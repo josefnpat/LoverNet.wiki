@@ -6,9 +6,9 @@ In this example, we will ask the server what version it is running.
 
 ## Sending Data To The Server Once
 
-To send data to the client once, the client must request the data from the server.
+To send data to the server once, we simply and blindly send information to the server to process.
 
-In this example, we will inform the server what our name is.
+_In this example, we will inform the server what our name is._
 
 For the server:
 
