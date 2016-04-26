@@ -20,6 +20,7 @@ Examples:
 Misc:
 
 * [[ASCII Diagram of the LoverNet module]]
+* [[Logging]]
 
 Notable Examples of Usage:
 
