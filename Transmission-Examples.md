@@ -12,7 +12,7 @@ For the server:
 lovernetlib = require('lovernet')
 lovernet = lovernetlib.new{type=lovernetlib.mode.server}
 lovernet:addOp('version')
-l:addProcessOnServer('version',function(self,peer,arg,storage)
+lovernet:addProcessOnServer('version',function(self,peer,arg,storage)
   return "1.0"
 end)
 ```
@@ -45,8 +45,8 @@ For the server:
 lovernetlib = require('lovernet')
 lovernet = lovernetlib.new{type=lovernetlib.mode.server}
 lovernet:addOp('whoami')
-l:addValidateOnServer('whoami',{name="string"})
-l:addProcessOnServer('whoami',function(self,peer,arg,storage)
+lovernet:addValidateOnServer('whoami',{name="string"})
+lovernet:addProcessOnServer('whoami',function(self,peer,arg,storage)
   local user = self:getUser(peer)
   user.name = arg.name
 end)
@@ -82,8 +82,8 @@ For the server:
 lovernetlib = require("lovernet")
 lovernet = lovernetlib.new{type=lovernetlib.mode.server}
 lovernet:addOp('c') -- (c)lick .. use single character to reduce bandwidth
-l:addValidateOnServer('c',{x="number",y="number",b="number"})
-l:addProcessOnServer('c',function(self,peer,arg,storage)
+lovernet:addValidateOnServer('c',{x="number",y="number",b="number"})
+lovernet:addProcessOnServer('c',function(self,peer,arg,storage)
   local user = self:getUser(peer)
   user.clicks = user.clicks or {}
   table.insert(user.clicks,{
