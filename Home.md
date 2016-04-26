@@ -16,6 +16,7 @@ Examples:
 * [[Example: Running Ambiguous Code On Server]]
 * [[Example: Client/Server Validation]]
 * [[Example: Client/Server Processing]]
+* [[Example: Client Processing Default]]
 
 Misc:
 
