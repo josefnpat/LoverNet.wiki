@@ -20,3 +20,7 @@ Examples:
 Misc:
 
 * [[ASCII Diagram of the LoverNet module]]
+
+Notable Examples of Usage:
+
+* [Dracul64](http://missingsentinelsoftware.com/game/dracul64)
