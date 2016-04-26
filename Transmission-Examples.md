@@ -13,7 +13,7 @@ lovernetlib = require('lovernet')
 lovernet = lovernetlib.new{type=lovernetlib.mode.server}
 lovernet:addOp('version')
 lovernet:addProcessOnServer('version',function(self,peer,arg,storage)
-  return "1.0"
+  return '1.0'
 end)
 ```
 
@@ -45,7 +45,7 @@ For the server:
 lovernetlib = require('lovernet')
 lovernet = lovernetlib.new{type=lovernetlib.mode.server}
 lovernet:addOp('whoami')
-lovernet:addValidateOnServer('whoami',{name="string"})
+lovernet:addValidateOnServer('whoami',{name='string'})
 lovernet:addProcessOnServer('whoami',function(self,peer,arg,storage)
   local user = self:getUser(peer)
   user.name = arg.name
@@ -79,10 +79,10 @@ _In this example, we will inform the server of every mousepress._
 For the server:
 
 ```lua
-lovernetlib = require("lovernet")
+lovernetlib = require('lovernet')
 lovernet = lovernetlib.new{type=lovernetlib.mode.server}
 lovernet:addOp('c') -- (c)lick .. use single character to reduce bandwidth
-lovernet:addValidateOnServer('c',{x="number",y="number",b="number"})
+lovernet:addValidateOnServer('c',{x='number',y='number',b='number'})
 lovernet:addProcessOnServer('c',function(self,peer,arg,storage)
   local user = self:getUser(peer)
   user.clicks = user.clicks or {}
@@ -101,7 +101,7 @@ end
 For the client:
 
 ```lua
-lovernetlib = require("lovernet")
+lovernetlib = require('lovernet')
 lovernet = lovernetlib.new()
 lovernet:addOp('c')
 
