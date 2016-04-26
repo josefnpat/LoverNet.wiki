@@ -162,6 +162,10 @@ end
 
 Updating a table of data for all clients.
 
+## Sending Latest Data To Clients
+
+
+
 ## Updating A Server Infrequently
 
 Checking for new chat messages
@@ -176,4 +180,6 @@ Adding confetti
 
 ## Client Side Processing
 
-Adding confetti
+Show all the available
+
+## Process users ?
