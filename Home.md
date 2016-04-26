@@ -13,6 +13,8 @@ Examples:
 * [[Example: Syncing Data To Clients]]
 * [[Example: Updating A Server Infrequently]]
 * [[Example: Updating A Server Frequently]]
+* [[Example: Running Ambiguous Code On Server]]
+* [[Example: Running Ambiguous Code On Client]]
 * [[Example: Client/Server Validation]]
 * [[Example: Client/Server Processing]]
 
