@@ -14,7 +14,6 @@ lovernet:addProcessOnServer('g',function(self,peer,arg,storage)
   storage.chat = storage.chat or {}
   local ret = {}
   for _,line in pairs(storage.chat) do
-    print(line.index,arg)
     if line.index > arg then
       table.insert(ret,{i=line.index,t=line.text})
     end
