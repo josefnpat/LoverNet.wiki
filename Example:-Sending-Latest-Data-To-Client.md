@@ -9,7 +9,11 @@ lovernetlib = require('lovernet')
 lovernet = lovernetlib.new{type=lovernetlib.mode.server}
 lovernet:addOp('q') -- (q)uery .. use single character to reduce bandwidth
 lovernet:addProcessOnServer('q',function(self,peer,arg,storage)
-  return = #self:getUsers()
+  local count = 0
+  for user_index,user in pairs(self:getUsers()) do
+    count = count + 1
+  end
+  return count
 end)
 
 function love.update(dt)
